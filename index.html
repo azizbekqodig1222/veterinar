@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PET WORLD | Ultra-Premium Pet Care & Animal Marketplace</title>
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Editorial Banner -->
+  <div class="top-banner">
+    <span>Complimentary White-Glove Delivery across Tashkent &amp; Uzbekistan on orders over 500,000 UZS</span>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo">
+        <span class="brand-icon"><i class="fa-solid fa-crown"></i></span>
+        <div class="brand-text">
+          <span class="brand-name">PET WORLD</span>
+          <span class="brand-sub">ATELIER &amp; CARE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#marketplace" class="nav-link">Boutique (52)</a>
+        <a href="#adoption" class="nav-link">Adoption Gallery</a>
+        <a href="#veterinary" class="nav-link">Vet Concierge</a>
+        <a href="#reviews" class="nav-link">Clientele</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="openWishlistBtn" aria-label="Wishlist">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+        <button class="icon-btn" id="openCartBtn" aria-label="Shopping Bag">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-eyebrow">
+          <span class="dot"></span> CURATED COMPANION LUXURY
+        </div>
+        <h1 class="hero-title">Elevated Living for Remarkable Companions.</h1>
+        <p class="hero-subtitle">
+          Discover bespoke nutrition, artisanal accessories, ethically vetted pet adoptions, and 24/7 clinical veterinary care tailored for discerning pet guardians.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#marketplace" class="btn btn-primary">
+            Explore Collection <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#adoption" class="btn btn-outline">
+            Meet Adoptable Pets
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>52+</strong>
+            <span>Curated Essentials</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>100%</strong>
+            <span>Vet-Certified</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>4.98★</strong>
+            <span>Guardian Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-image-frame">
+          <img 
+            src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=1000&q=85" 
+            alt="Luxury Golden Dog Portrait" 
+            class="hero-img"
+          />
+          <div class="floating-card glass-card">
+            <div class="fc-icon"><i class="fa-solid fa-shield-dog"></i></div>
+            <div>
+              <p class="fc-title">Royal Holistic Nutrition</p>
+              <p class="fc-sub">Cold-pressed &amp; grain-free formulas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marketplace Section -->
+  <section class="section marketplace-section" id="marketplace">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">THE BOUTIQUE</span>
+        <h2 class="section-title">Curated Marketplace</h2>
+        <p class="section-desc">Over 50 meticulously sourced nutrition &amp; lifestyle essentials for Dogs, Cats, Birds, and Aquatic life.</p>
+      </div>
+
+      <!-- Search & Filter Controls -->
+      <div class="filter-bar glass-panel reveal">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" placeholder="Search 52+ products (e.g., salmon, collar, cage, aquarium)..." />
+          <button id="clearSearchBtn" class="clear-search hidden" aria-label="Clear search">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="filter-controls">
+          <!-- Species Filter -->
+          <div class="filter-pills" id="categoryFilters">
+            <button class="pill active" data-category="all">All Pets</button>
+            <button class="pill" data-category="dogs"><i class="fa-solid fa-dog"></i> Dogs</button>
+            <button class="pill" data-category="cats"><i class="fa-solid fa-cat"></i> Cats</button>
+            <button class="pill" data-category="birds"><i class="fa-solid fa-dove"></i> Birds</button>
+            <button class="pill" data-category="fish"><i class="fa-solid fa-fish"></i> Fish</button>
+          </div>
+
+          <!-- Type & Sort -->
+          <div class="select-group">
+            <select id="typeFilter" class="custom-select" aria-label="Filter by Product Type">
+              <option value="all">All Types (Food &amp; Accessories)</option>
+              <option value="food">Gourmet Food &amp; Treats</option>
+              <option value="accessories">Luxury Accessories &amp; Gear</option>
+            </select>
+
+            <select id="sortFilter" class="custom-select" aria-label="Sort Products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Filter Summary -->
+      <div class="results-meta">
+        <span id="resultsCount">Showing 52 products</span>
+        <button id="resetFiltersBtn" class="text-link hidden">Reset all filters</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid">
+        <!-- Populated dynamically via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Pet Adoption Gallery -->
+  <section class="section adoption-section" id="adoption">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">SANCTUARY &amp; REHOMING</span>
+        <h2 class="section-title">Pet Adoption Gallery</h2>
+        <p class="section-desc">Every companion in our sanctuary receives full medical rehabilitation, behavioral enrichment, and lifelong support.</p>
+      </div>
+
+      <div class="adoption-filters reveal">
+        <button class="pill active" data-adopt="all">All Companions</button>
+        <button class="pill" data-adopt="dogs">Dogs</button>
+        <button class="pill" data-adopt="cats">Cats</button>
+        <button class="pill" data-adopt="birds">Birds</button>
+        <button class="pill" data-adopt="fish">Aquatics</button>
+      </div>
+
+      <div class="adoption-grid" id="adoptionGrid">
+        <!-- Populated dynamically via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Veterinary Directory & Appointment Booking -->
+  <section class="section vet-section" id="veterinary">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">CLINICAL EXCELLENCE</span>
+        <h2 class="section-title">Veterinary Directory &amp; Concierge</h2>
+        <p class="section-desc">Connect with board-certified specialists for preventative wellness, diagnostics, avian care, and aquatic medicine.</p>
+      </div>
+
+      <div class="vet-layout">
+        <!-- Vet Specialists Cards -->
+        <div class="vet-directory" id="vetDirectory">
+          <!-- Populated dynamically via script.js -->
+        </div>
+
+        <!-- Appointment Booking Console -->
+        <div class="booking-card glass-panel reveal" id="bookingPanel">
+          <div class="booking-header">
+            <span class="booking-badge"><i class="fa-regular fa-calendar-check"></i> Instant Scheduling</span>
+            <h3>Book a Clinical Consultation</h3>
+            <p>Select your preferred specialist, date, and time slot. Confirmations are saved directly to your personal itinerary.</p>
+          </div>
+
+          <form id="bookingForm" class="booking-form">
+            <div class="form-group">
+              <label for="vetSelect">Select Veterinarian</label>
+              <select id="vetSelect" class="custom-input" required>
+                <!-- Populated dynamically -->
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="petNameInput">Pet's Name</label>
+                <input type="text" id="petNameInput" class="custom-input" placeholder="e.g., Oliver" required />
+              </div>
+              <div class="form-group">
+                <label for="petSpeciesSelect">Species</label>
+                <select id="petSpeciesSelect" class="custom-input" required>
+                  <option value="Dog">Dog</option>
+                  <option value="Cat">Cat</option>
+                  <option value="Bird">Bird</option>
+                  <option value="Fish / Exotic">Fish / Exotic</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptDate">Preferred Date</label>
+                <input type="date" id="apptDate" class="custom-input" required />
+              </div>
+              <div class="form-group">
+                <label for="apptTime">Time Slot</label>
+                <select id="apptTime" class="custom-input" required>
+                  <option value="10:00 AM">10:00 AM</option>
+                  <option value="11:30 AM">11:30 AM</option>
+                  <option value="02:00 PM">02:00 PM</option>
+                  <option value="04:15 PM">04:15 PM</option>
+                  <option value="06:00 PM">06:00 PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="ownerNameInput">Guardian Full Name &amp; Phone</label>
+              <input type="text" id="ownerNameInput" class="custom-input" placeholder="e.g., Amir Karimov • +998 90 123 45 67" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Confirm Appointment <i class="fa-solid fa-check"></i>
+            </button>
+          </form>
+
+          <!-- Saved Appointments List -->
+          <div class="saved-appointments" id="savedAppointmentsContainer">
+            <h4>Your Scheduled Visits (<span id="apptCount">0</span>)</h4>
+            <div id="appointmentsList" class="appointments-list">
+              <!-- Populated from LocalStorage -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section class="section reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">GUARDIAN STORIES</span>
+        <h2 class="section-title">Trusted by Discerning Pet Owners</h2>
+        <p class="section-desc">Verified experiences from our marketplace, adoption sanctuary, and clinical suites.</p>
+      </div>
+
+      <div class="reviews-grid" id="reviewsGrid">
+        <!-- Populated dynamically via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo light">
+          <span class="brand-icon"><i class="fa-solid fa-crown"></i></span>
+          <div class="brand-text">
+            <span class="brand-name">PET WORLD</span>
+            <span class="brand-sub">ATELIER &amp; CARE</span>
+          </div>
+        </a>
+        <p>Setting the gold standard in holistic animal nutrition, bespoke accessories, ethical adoption, and veterinary excellence across Uzbekistan.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Boutique</h4>
+        <a href="#marketplace">Canine Collection</a>
+        <a href="#marketplace">Feline Atelier</a>
+        <a href="#marketplace">Avian Sanctuary</a>
+        <a href="#marketplace">Aquatic Architecture</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Services</h4>
+        <a href="#adoption">Adoption Program</a>
+        <a href="#veterinary">24/7 Vet Concierge</a>
+        <a href="#veterinary">Nutritional Consults</a>
+        <a href="#reviews">Verified Reviews</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Flagship Lounge</h4>
+        <p><i class="fa-solid fa-location-dot"></i> 14 Amir Temur Avenue, Tashkent</p>
+        <p><i class="fa-solid fa-phone"></i> +998 (71) 200-88-99</p>
+        <p><i class="fa-solid fa-envelope"></i> concierge@petworld.uz</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 PET WORLD Atelier &amp; Veterinary Care. All prices in UZS.</p>
+    </div>
+  </footer>
+
+  <!-- ================= MODALS & DRAWERS ================= -->
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop">
+    <div class="modal-dialog product-modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeProductModal" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-body" id="productModalContent">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Pet Profile Modal (Adoption) -->
+  <div class="modal-backdrop" id="petModalBackdrop">
+    <div class="modal-dialog pet-modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closePetModal" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-body" id="petModalContent">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop">
+    <aside class="drawer" id="cartDrawer" aria-label="Shopping Bag">
+      <div class="drawer-header">
+        <h3><i class="fa-solid fa-bag-shopping"></i> Your Shopping Bag</h3>
+        <button class="modal-close static" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="drawer-body" id="cartItemsContainer">
+        <!-- Cart items rendered dynamically -->
+      </div>
+      <div class="drawer-footer">
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">0 UZS</strong>
+        </div>
+        <div class="cart-summary-row small">
+          <span>White-Glove Courier</span>
+          <span id="cartShipping">Free</span>
+        </div>
+        <div class="cart-summary-row total">
+          <span>Total</span>
+          <strong id="cartTotal">0 UZS</strong>
+        </div>
+        <button class="btn btn-primary btn-full" id="checkoutBtn">
+          Complete Luxury Order <i class="fa-solid fa-lock"></i>
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Wishlist Drawer -->
+  <div class="drawer-backdrop" id="wishlistBackdrop">
+    <aside class="drawer" id="wishlistDrawer" aria-label="Saved Wishlist">
+      <div class="drawer-header">
+        <h3><i class="fa-solid fa-heart"></i> Saved Wishlist</h3>
+        <button class="modal-close static" id="closeWishlistBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="drawer-body" id="wishlistItemsContainer">
+        <!-- Wishlist items rendered dynamically -->
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
